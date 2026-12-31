@@ -28,3 +28,7 @@ input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:tex
 /* Preserve the Frame wordmark's native proportions on every viewport. */
 .site-brand .header-frame-logo{width:72px;height:30px;object-fit:contain;border-radius:4px;flex:none}
 @media(max-width:680px){.site-brand .header-frame-logo{width:62px;height:26px}}
+
+/* Square brand mark in navigation, independent of the hero artwork. */
+.site-brand .header-frame-logo{width:38px;height:38px;object-fit:contain;border-radius:9px;flex:none}
+@media(max-width:680px){.site-brand .header-frame-logo{width:34px;height:34px}}
