@@ -18,3 +18,9 @@ main{width:min(1160px,calc(100% - 48px));margin:auto}.hero{min-height:min(690px,
 
 /* Frame wordmark: clean, undistorted hero */
 .hero-art:before{display:none!important}.art-core{width:min(560px,100%);aspect-ratio:1418/591}.art-core img{aspect-ratio:1418/591;filter:none}.art-orbit,.art-tag{display:none!important}
+
+/* Prevent browser tap flashes and accidental selection on controls; keep text selectable. */
+button,a,[role="button"],.product-row,.hero-slide,.site-brand{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #43a9ce;outline-offset:3px}
+input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
