@@ -24,3 +24,7 @@ button,a,[role="button"],.product-row,.hero-slide,.site-brand{-webkit-tap-highli
 button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
 button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #43a9ce;outline-offset:3px}
 input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
+
+/* Preserve the Frame wordmark's native proportions on every viewport. */
+.site-brand .header-frame-logo{width:72px;height:30px;object-fit:contain;border-radius:4px;flex:none}
+@media(max-width:680px){.site-brand .header-frame-logo{width:62px;height:26px}}
