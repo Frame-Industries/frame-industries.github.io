@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mhmahdavi1391.github.io/frame/sitemap.xml
+Sitemap: https://frame-industries.github.io/sitemap.xml
